@@ -1,0 +1,90 @@
+/* Overall Page */
+.landing-page-container {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 3rem;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-logo h2 {
+  color: #333;
+  margin: 0;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar-actions button {
+  padding: 0.5rem 1.2rem;
+  background-color: #FF9839;
+  border: none;
+  color: white;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.navbar-actions button:hover {
+  background-color: #e97b19;
+}
+
+/* Main Section */
+.landing-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 3rem;
+  flex-wrap: wrap;
+}
+
+.landing-text {
+  max-width: 500px;
+}
+
+.landing-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #FF9839;
+}
+
+.landing-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+.get-started-btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #FF9839;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.get-started-btn:hover {
+  background-color: #e97b19;
+}
+
+/* Image */
+.landing-image img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
